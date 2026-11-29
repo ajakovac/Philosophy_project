@@ -68,46 +68,51 @@
     - Renormalization Group: how should we construct the time evolution in $\mathcal C'$ 
 
 - consequence: **analytic thinking**
-    - state variables are the microscopic degrees of freedom, the others are dervied quantities
-    - ultimate goal: TOE (Theory of Everything) $\to$ SM is a good candidate
-    - all other observables are derived quantities!
+    - in a given context the variables can have complicated relations (contraints, complicated dynamics)
+    - common cause: $$x=f(z),\; y=g(z)\; y=g\circ f^{-1}(x)$$
+        - it is worth to build a model for the common cause, even if has more components, or not directly observable
+        - common cause $\to$ ingredients, parts
+        - the $x$ and $y$ observables are derived quanties
+    - hierarchy of ingredients $\to$ ultimate goal: TOE (Theory of Everything) $\to$ Standard Model is a good candidate!
     - seems to be a complete description $\to$ leads to complete understanding of the world
 
-- how complicated is the TOE, if the context is the IR world?
-    - in principle: all quantum field components $\Rightarrow$ infinite degrees of freedom
-    - but: HUGE symmetry $\to$ degrees of freedom is a **finite number**
-    - technical treatment: **path integral**
-        - IR obervables are drawn up as function(al)s of the microscopic (field) variables $\Phi$
-        - average over all microscopic configurations with some weights: $w(\Phi) \sim e^{-S(\Phi)}$
-        - constraints are taken into account as parametric weights
-        - degrees of freedom $\to$ number of independent parameters in the weights
-    - only a finite number of terms in $S(\Phi)$ can survive the continuum limit (when the microscopic scale $\to0$)
-        - meaning: the world is finite dimensional! $\to$ according to the SM: about 21 parameters + gravity
-    - 
+- extra bonus: the fundamental model is **simple**
+    - generic argument: for a distant object the fine details do not matter
+    - technically:
+        - microscopic state variables: fields $\Phi$ defined on an ultraviolet (UV) mesh with  lattice spacing $a$   
+            - $a\to0$ continuum limit
+        - context: infrared (IR) observables $O$
+            - represent them as functions of the field: $O\mapsto O(\Phi)$
+            - usually a multipolynomial $\to$ field components and derivations
+        - find the value of the observable as a (weighted) expected value over the field configurations $$ O = \left\langle O(\Phi) e^{-S(\Phi, g)} \right\rangle_\Phi$$
+            - $g$ parameters $\to$ coupling constants if we use polynomial expansion
+            - result: $O(g)$, so coupling constants can be adapted to observations
+            - $N_\text{dof} = $ number of coupling constants
+    - dimensional analysis
+        - dimension of a quantity: if unit of measure of distance is changed by $r$, the quantity value changes as $x\to x r^{-d_x}$
+        - lattice spacing $\to$ -1, differentiation $\to$ 1
+        - action $\to$ 0 (since it appears in the exponent)
+        - fields and coupling constants have a definite dimension
+    - IR observable $O(g)$ $\to$ argument must be dimensionless $\to$ $\bar g = a^{-d_g} g$
+        - for couplings with negative dimension: $\bar g \stackrel {a\to0} \longrightarrow 0$
+        - only couplings with positive or zero dimension may survive!
+        - there is just a finite such terms exist (in 3+1D)
+    - examples:
+        - electrodynamics: $$\mathcal L = \frac12 F_{\mu\nu}F^{\mu\nu} + \sum_a \bar \Psi_a( iD_\mu\gamma^\mu -m)\Psi_a$$
+            - covariant derivative: $D_\mu = \partial_\mu+ie_a A_\mu$
+            - field strength: $F_{\mu\nu}=[D_\mu, D_\nu]$
+            - $N_\text{dof}\to$ charges, masses
+        - Standard Model: 21 parameters + gravity
+        - string theory: just 1 parameter (string tension)
+- corollary:
+    - TOE has a finite parameter (finite $N_\text{dof}$)
+    - the world is a finite dimensional manifold!
+    - pretty convincing!
+    - but not true...
 
-- **the path integral method**
-    - important observations: IR physics
-    - microscopic vs macroscopic 
-
-- how many world variables are there?
-    - Occham's razor $\to$ we shall keep the fewest possible state variables
-
-- how to find the model?
-    - observation: collect a lot of facts
-    - **scientific method** $\to$ the traditional way; System II.
-        - modelling: choose a finite number of state variables, and try to express the dynamics as well as the other observables in a given approximation
-        - give predicions, verify them with experiments
-        - refine the model gradually
-        - state variables and models are explicit
-    - **AI method** $\to$ the new way; System I.
-        - choose a large functional space for the target variables
-        - fit the parameters for the best description in a training set $\to$ test is in a test set
-        - variables and models are implicit
-    - why we needed the AI method, once we had an old reliable method?
 
 
 ### Failiure of the scientific method
-
 
 - **paradox**
     - examples:
@@ -126,4 +131,17 @@
     - what is relevant on small scale, *irrelevant* on larger scales! the state is described by completely different variables
     - what is relevant on large scales, irrelevant (or simple does not even exist) on small scales (like "granny")
 - Why? How can we describe this behavior mathematically?
+
+- how to find the model?
+    - observation: collect a lot of facts
+    - **scientific method** $\to$ the traditional way; System II.
+        - modelling: choose a finite number of state variables, and try to express the dynamics as well as the other observables in a given approximation
+        - give predicions, verify them with experiments
+        - refine the model gradually
+        - state variables and models are explicit
+    - **AI method** $\to$ the new way; System I.
+        - choose a large functional space for the target variables
+        - fit the parameters for the best description in a training set $\to$ test is in a test set
+        - variables and models are implicit
+    - why we needed the AI method, once we had an old reliable method?
 
