@@ -112,6 +112,50 @@
     - the two are analytically independent!
 
 - Why? How can we describe this behavior mathematically?
+    - the Yang-Mills mass gap problem (Milleneum Prize Problem) concerns this question
+    - for a less rigorous (phyics-style) explanation we can figure out
+
+### Math behind
+
+- the surprise is not that there are multi-quark states, but that they are living so long
+- what is a "cake"? $\to$ always changing matter content, microscopic configuration
+    - classical "objects" are not single quark-states, but a collection of them
+    - for definition we need (quasi-)conserved features (like shape descriptors)
+    - remark: classical limit of QM: not an electron becomes classical, but there are observables whose value are quasi-conserved
+
+- what is the value of a given feature?
+    - microscopically a complicated expression
+    - but there are (exact) relations between them
+    - these relations may have self-consistent solutions!
+    - a typical example: $$x(x^2-1)=0$$
+        - $x=0$ solution: induced solution, if $x$ is a derived quantity, only this solution exists
+        - $x=\pm1$ self-consistent solution: assuming that $x$ is present in the dynamics, this possibility shows up
+    - actual example: electron-proton QED, $e^-e^-p^+p^+$ 4-fermion interaction running $\to$ singularity at the bound state formation energy: [Singularities in the RG flow
+A Jakovác
+Physical Review D 114 (4), 045001](https://journals.aps.org/prd/pdf/10.1103/3wv1-fbg9)
+    - lesson:
+        - if we assume $x=0$, and thus leave out from the dynamics $\Rightarrow$ completely consistent solution
+        - if we try to include $x$ we may have find another self-consistent solution
+        - we do not know a priori which $x(\Phi)$ feature can have a self-consistent solution!
+- gradual approach to the IR $\to$ renormalization group
+    - gradually activate IR modes
+        - shadow IR by auxiliary dynamics $\to$ shadow scale $k$
+        - gradually remove shadowing
+        - follow the change of the dynamics as differential equation for the couplings $$\frac{dg_i}{dk} = \beta_i(g)$$
+        - associate a term for the singled out operator and follow its change
+    - $\beta \sim \text{linear} \;\Rightarrow$ fixed point, critical points, asymptotic safety
+    - $\beta \sim \beta'_2(k) g^2\;\Rightarrow $ rescaled solution $$g(k) = (1+g_\text{UV} \beta_2(k))^{-1}g_\text{UV}k^{-d_g}$$
+        - $g_\text{UV}$ is a small quantity
+        - if $\beta_2(k)\sim \log k/k_0$, then $g_\text{UV}\beta_2(k_*)=-1$ can be satisfied $\Rightarrow$ Landau pole behaviour (e.g. QED, QCD couplings)
+        - seemingly for a bounded $\beta_2(k)$ we never leave the perturbative regime
+    - loophole: if $\beta_2(k)$ is a matrix, it can have large eigenvalues even if the individual matrix elements are small!
+        - 4-fermion interaction condition for the pole $$g_\text{UV} \beta_2(k_*) = -1\quad\Rightarrow\quad \text{Bethe-Salpeter-equation}$$
+        - bound states show up as singularities for the 4-point function!
+        - so the 4-point function is not sensible below that scale
+        - solution: introduce representing $H$-fields $\to$ singularity goes into propagator, which is fine.
+- long living properties appear as singularities in Fourier space
+    - propagator: pole means an asymptotic state
+    - bound states (Bethe-Salpeter equation): singularities of the scattering matrix
 
 - how to find the model?
     - observation: collect a lot of facts
