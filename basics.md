@@ -1,19 +1,3 @@
-
-### The Millenial Prize Problems, and the mass gap problem
-
-- David Hilbert 1900: 23 problems to guide mathematical research
-    - several physics related
-    - not very precise question, rather orientation
-- Clay Mathemticcs Institute: 7 open problems, each $1M prize for the solution
-    - Poincaré conjecture: 2002-3 G. Perelman
-    - Riemann hypothesis: proved recently (Levent Alpöge) using Claude
-- two physics-related problems:
-    - Navier-Stokes existence and smoothness: partially solved by OpenAI
-    - Yang-Mills mass gap: existence solved by OpenAI
-- mass gap problem
-    - why is it significant?
-    - why is it true?
-
 ### Understanding the world
 
 - "world": a self-contained *system*
@@ -34,17 +18,6 @@
     - **dynamics** ($\mathcal D$): the actual recursion $\mathcal D: S\to S$, mapping today's state to tomorrow's state
 
 
-- models $-$ examples from physics
-    - **mechanics** systems
-        - state variables: describing matter configuration $\to$ positions and velocity of point masses
-        - dynamic model: Newton equations, or Hamiltonian/Lagrangian
-    - **electrodynamics**
-        - state variables: vectorpotential, currents
-        - dynamics: Maxwell-equations
-    - **large energy world**
-        - state variables: matter and gauge fields
-        - dynamics: Standard Model
-    - all of them contain very large number (infinite number) of state variables!
 
 - **contexts** ($\mathcal C$)
     - we do want to describe every detail!
@@ -65,7 +38,6 @@
     - examples
         - clockwork: knowing the parts and the construction rules we can understand the working of the clockwork
         - atom: knowing the ingredients and the underlying dynamics (QM) we can explain the properties of the atom
-    - Renormalization Group: how should we construct the time evolution in $\mathcal C'$ 
 
 - consequence: **analytic thinking**
     - in a given context the variables can have complicated relations (contraints, complicated dynamics)
@@ -75,6 +47,7 @@
         - the $x$ and $y$ observables are derived quanties
     - hierarchy of ingredients $\to$ ultimate goal: TOE (Theory of Everything) $\to$ Standard Model is a good candidate!
     - seems to be a complete description $\to$ leads to complete understanding of the world
+        -  that is why it is worth to deal with physics!
 
 - extra bonus: the fundamental model is **simple**
     - generic argument: for a distant object the fine details do not matter
@@ -96,6 +69,7 @@
     - IR observable $O(g)$ $\to$ argument must be dimensionless $\to$ $\bar g = a^{-d_g} g$
         - for couplings with negative dimension: $\bar g \stackrel {a\to0} \longrightarrow 0$
         - only couplings with positive or zero dimension may survive!
+            - exmaple: Fermi coupling (neutrino interaction strength) $d_F=-2$ $\Rightarrow$ neutrino weakly interacting in IR: confirmed
         - there is just a finite such terms exist (in 3+1D)
     - examples:
         - electrodynamics: $$\mathcal L = \frac12 F_{\mu\nu}F^{\mu\nu} + \sum_a \bar \Psi_a( iD_\mu\gamma^\mu -m)\Psi_a$$
@@ -114,22 +88,29 @@
 
 ### Failiure of the scientific method
 
-- **paradox**
-    - examples:
-        - granny's cake
-        - eating soup
-    - we can use the world (segments of the world) without knowing the TOE $\to$ without knowing the state variables, the relevant questions
-    - after knowing SM (the proxy TOE), we stil do not know anything about the other segments of the world
-    - concepts are too complicated from the SM point of view: not eviden, what is the difference on quark level between the cake and the granny...
+- positive example: gas or fluid
+    - UV degrees of freedom: molecules
+    - IR relevant quantities
+        - densities ($e$, $n$, $s$) $\Rightarrow$ can be expressed as functions of the UV modes
+        - show up as conserved quanties from the point of view of the UV physics
+        - entropy (density) $\to$ number of UV configurations
+    - IR physics can be explained from the UV (maybe complicated, requires numerical simulations)
 
-- observation
-    - two atom system is more complicated than a one atom system
-    - three atom system is even more complicated
-    - $10^{23}$ atom system, however, is simpler $\to$ gas or solid
-- conclusion
-    - the relevant questions change
-    - what is relevant on small scale, *irrelevant* on larger scales! the state is described by completely different variables
-    - what is relevant on large scales, irrelevant (or simple does not even exist) on small scales (like "granny")
+- granny's cake
+    - paradox:
+        - we can not make cake even though we know SM
+        - granny does not know shit, still can make great cakes $\to$ to almost every field in real life physics is irrelevant
+    - UV degrees of freedom: quarks ($\to$ molecules)
+    - IR relevant quantities: granny, cake
+        - extremely complicated multi-quark systems (even not clear what is the difference between the granny and the cake)
+        - multi-molecule systems: according to our argumentation they are weakly interacting, falling apart quickly
+        - still they are considerably conserved (at least long living) quantities
+
+- software-hardware
+    - software does not require a given hardware $\Rightarrow$ knowing the software we do not know anything about the hardware
+    - hardware does not specify a given software $\Rightarrow$ knowing the hardware we do not know anything about the software
+    - the two are analytically independent!
+
 - Why? How can we describe this behavior mathematically?
 
 - how to find the model?
@@ -144,4 +125,30 @@
         - fit the parameters for the best description in a training set $\to$ test is in a test set
         - variables and models are implicit
     - why we needed the AI method, once we had an old reliable method?
+- models $-$ examples from physics
+    - **mechanics** systems
+        - state variables: describing matter configuration $\to$ positions and velocity of point masses
+        - dynamic model: Newton equations, or Hamiltonian/Lagrangian
+    - **electrodynamics**
+        - state variables: vectorpotential, currents
+        - dynamics: Maxwell-equations
+    - **large energy world**
+        - state variables: matter and gauge fields
+        - dynamics: Standard Model
+    - all of them contain very large number (infinite number) of state variables!
 
+
+### addendum: he Millenial Prize Problems, and the mass gap problem
+
+- David Hilbert 1900: 23 problems to guide mathematical research
+    - several physics related
+    - not very precise question, rather orientation
+- Clay Mathemticcs Institute: 7 open problems, each $1M prize for the solution
+    - Poincaré conjecture: 2002-3 G. Perelman
+    - Riemann hypothesis: proved recently (Levent Alpöge) using Claude
+- two physics-related problems:
+    - Navier-Stokes existence and smoothness: partially solved by OpenAI
+    - Yang-Mills mass gap: existence solved by OpenAI
+- mass gap problem
+    - why is it significant?
+    - why is it true?
